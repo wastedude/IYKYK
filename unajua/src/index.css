@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #1DB954;
+  --color-accent-dark: #159A42;
+  --color-correct: #22C55E;
+  --color-pass: #EF4444;
+  --color-bg-light: #FAFAF7;
+  --color-surface-light: #FFFFFF;
+  --color-border-light: #E5E3DC;
+  --color-bg-dark: #0F0F0E;
+  --color-surface-dark: #1C1C1A;
+  --color-border-dark: #2E2E2B;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100dvh;
+}
